@@ -1,0 +1,73 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local editor settings
+.vscode/
+
+# Local backups
+*.backup
+*.before_cleanup
+*.pre_scope_integration
+*.verified_backup
+vapt_api_backup.py
+
+# Local development files
+*.backup-*
+apply_msf_patch.py
+
+# Assessment audit logs
+audit.log.jsonl
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local files and logs
+*.log
+*.sqlite
+*.db
+
+# Backups
+*.backup-*
+
+# Local backups
+*.bak
+*.backup*
+*.before_*
+
+# Runtime logs and generated files
+audit.log*
+__pycache__/
+.venv/
+*.pyc
+
+# Accidental terminal output file
+tatus --short
+
+# Local authorization records
+engagement.json
+
+# Testing cache
+.pytest_cache/
+
+# Windows download markers
+*:Zone.Identifier
+# Run artifacts
+runs/
+lab/*.local.json
